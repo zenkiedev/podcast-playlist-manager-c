@@ -1,4 +1,7 @@
 # **PODQUEST**
+
+Gerenciador de playlist de podcasts em C, usando lista ligada: adicionar, remover, tocar, shuffle e relatório.
+
 EP-1 | Estrutura de Dados - 3° Semestre -  Bacharelado em Ciência da Computação - Senac Santo Amaro
 
 <div align="center">
@@ -13,7 +16,7 @@ EP-1 | Estrutura de Dados - 3° Semestre -  Bacharelado em Ciência da Computaç
 
   * Quero poder remover um episodio de podcast, caso eu não queira mais ouvi-lo
 
-  * Quero poder começar a tocar minha playlist e saber qual podcast esta sendo reproduzido no momento, para poder verificar se quero ouvir aquele ou se passo para o próximo 
+  * Quero poder começar a tocar minha playlist e saber qual podcast esta sendo reproduzido no momento, para poder verificar se quero ouvir aquele ou se passo para o próximo
 
   * Quero poder escolher a opção “shuffle” que, ao passar para o próximo podcast, escolhe um episódio aleatório da minha playlist para tocá-lo
 
@@ -22,15 +25,15 @@ EP-1 | Estrutura de Dados - 3° Semestre -  Bacharelado em Ciência da Computaç
 # 2. **Especificações**
 
   * Um episodio de podcast terá as seguintes informações:
-  
+
       * Nome do Podcast, com no máximo 64 caracteres
-      
+
       * PodcastId, um número inteiro que identifica aquele podcast
-      
+
       * Nome do Episódio, com no máximo 64 caracteres
-      
-      * Um número inteiro que representará qual é o episódio 
-      
+
+      * Um número inteiro que representará qual é o episódio
+
       * Uma lista com palavras-chave do episódio, cada palavra tendo no máximo 64 caracteres
 
 # 3. **Execução**
@@ -46,3 +49,10 @@ EP-1 | Estrutura de Dados - 3° Semestre -  Bacharelado em Ciência da Computaç
  * próximo   : imprime o próximo episódio na lista. Se a opção shuffle estiver ativada, deve ser um episódio aleatório, diferente da ordem que foram inseridos
 
  * relatório :  o programa imprime quais são os podcasts que existem na playlist, algo como “2 podcasts na sua playlist! Veja abaixo quais sao:”, com a lista de nomes, um por linha
+
+# 4. **Como compilar e rodar**
+
+```
+gcc main.c linkedlist.c -o podquest
+./podquest
+```
